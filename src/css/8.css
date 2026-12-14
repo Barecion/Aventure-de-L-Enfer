@@ -1,0 +1,34 @@
+.background4 {
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/img/stewiebrianescape.jpg");
+  background-position: center;
+  z-index: -1;
+  background-size: contain;
+}
+
+.terminal3 {
+  background-color: black;
+  border: 4px solid red;
+  border-radius: 8px;
+  max-width: 300px;
+  width: 70%;
+  box-shadow: 0 0 50px rgba(red, red, red, red);
+  text-align: center;
+  position: fixed;
+  top: 0%;
+  bottom: 0;
+  left: 60%;
+  right: 0%;
+  margin: auto;
+  height: 30vh;
+  box-sizing: border-box;
+}
+
+p {
+  font-style: italic;
+  font-size: larger;
+}

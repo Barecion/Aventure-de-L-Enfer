@@ -1,0 +1,50 @@
+.background3 {
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/img/stewierescue.jpg");
+  background-position: center;
+  z-index: -1;
+  background-size: contain;
+}
+
+.cache {
+  display: none;
+}
+
+.zone-secrete {
+  position: absolute;
+  top: 57vh;
+  left: 25vw;
+  width: 5vw;
+  height: 5vw;
+  cursor: pointer;
+}
+
+.boite-enigme {
+  display: none;
+  background-color: grey;
+  border: 5px solid black;
+  border-radius: 8px;
+  padding: 30px;
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 500px;
+  width: 85%;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+}
+
+#objet-clique:checked ~ .boite-enigme {
+  display: block;
+}
+
+h1 {
+  color: grey;
+  font-size: smaller;
+}

@@ -1,0 +1,17 @@
+.background6 {
+  position: fixed;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background-image: url("../../assets/img/stewiebrianstatue.jpg");
+  background-position: center;
+  z-index: -1;
+  background-size: contain;
+}
+
+header {
+
+ color: white;
+ font-size: large;
+}
